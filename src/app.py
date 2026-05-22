@@ -251,7 +251,7 @@ with tab_calc:
         
         ax.set_xlabel('Puntaje de Crédito')
         ax.set_ylabel('Cantidad de Usuarios')
-        ax.set_xlim(520, 680) # Ajustado al rango estándar
+        ax.set_xlim(420, 780) # Ajustado al rango estándar
         
         ax.legend()
         st.pyplot(fig)
